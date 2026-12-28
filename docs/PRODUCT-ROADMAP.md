@@ -24,7 +24,7 @@ Free plan gives users:
 
 - Clean chat UI (ChatGPT-like, no friction)
 - Unlimited context + persistent memory across sessions
-- Connect their apps/services (GitHub, Notion, Vercel, etc.)
+- Connect their apps/services (GitHub, Notion, Coolify, etc.)
 - Multi-agent missions (basic)
 
 ### Free vs Paid
@@ -71,7 +71,7 @@ When a user starts a new session, they set a goal. The app:
 Instead of overwhelming users with a blank prompt, the AI surfaces structured choices at the right moment:
 
 > "You want to build a website. First, pick a host:"
-> **[Vercel]** **[Netlify]** **[Self-host]** **[Help me decide]**
+> **[Coolify]** **[Netlify]** **[Self-host]** **[Help me decide]**
 
 Then guides them through each step — domain, framework, deployment — all via conversation + guided cards.
 
@@ -90,7 +90,7 @@ Then guides them through each step — domain, framework, deployment — all via
 | Context dies silently      | Compaction handled, progress saved   |
 | No memory between sessions | Full persistent memory               |
 | No multi-agent             | Spawn specialists mid-session        |
-| No app integrations        | Connect GitHub, Vercel, Notion, etc. |
+| No app integrations        | Connect GitHub, Coolify, Notion, etc. |
 
 ### Tagline
 
